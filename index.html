@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冬雪幻境・合掌村攝影六日遊 (可編輯版)</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* 日式點點微紋理背景 */
+        .bg-dot-pattern {
+            background-color: #f7f9fa;
+            background-image: radial-gradient(#3b7aae 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .japanese-card {
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(59, 122, 174, 0.08);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        /* 編輯狀態時的精緻視覺提示 */
+        [contenteditable="true"]:focus {
+            outline: 2px dashed #3B7AAE;
+            outline-offset: 4px;
+            background-color: rgba(59, 122, 174, 0.03);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-dot-pattern text-slate-700 font-sans pb-24">
+
+    <div class="relative bg-[#3B7AAE] text-white py-12 px-6 text-center overflow-hidden rounded-b-[40px] shadow-lg">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1542640244-7e672d6cef21?auto=format&fit=crop&w=500&q=80');"></div>
+        <div class="relative z-10">
+            <span class="inline-block bg-white/20 text-xs px-3 py-1 rounded-full mb-3 backdrop-blur-sm">116年1月15日 出發 ｜ 尊榮 45 人座大巴士一人兩座</span>
+            <h1 class="text-2xl font-bold tracking-wide">冬雪幻境・合掌村攝影團</h1>
+            <p class="text-sm opacity-90 mt-1">雪猴泡湯・冬候鳥・北阿爾奔斯雪山 6 日精華</p>
+        </div>
+    </div>
+
+    <main class="max-w-md mx-auto px-4 mt-6 space-y-8">
+
+        <section id="day1" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 1</span>
+                    <h2 class="font-bold text-lg text-slate-800">啟程・飛往中部雪國</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-blue-50 text-[#3B7AAE] text-xs px-2 py-0.5 rounded">交通</span>
+                            <h3 id="d1-t1-title" class="font-bold text-slate-800">桃園機場 → 名古屋中部國際機場</h3>
+                        </div>
+                        <button onclick="editElement('d1-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d1-t1-desc" class="text-sm text-slate-500 pr-2">搭乘星宇航空 JX838 (14:40-18:15)，專車前往名古屋市區（約40公里/50分鐘）。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍星宇機內</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-gray-100 text-slate-500 rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-amber-50 text-amber-700 text-xs px-2 py-0.5 rounded">酒店</span>
+                            <h3 class="font-bold text-slate-800">宿：名古屋市區飯店</h3>
+                        </div>
+                        <button onclick="editElement('d1-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d1-t2-desc" class="text-sm text-slate-500 pr-2">抵達後入住，享用機上餐與精緻宵夜簡餐。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d1-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d1-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 飛機預計於傍晚降落，若天氣晴朗，可在右側機窗嘗試捕捉高空日落與日本陸地初現的藍調微光。</p>
+                    <p><strong>🚗 交通資訊：</strong> 機場至市區由專屬大巴接送，大巴停靠於機場專用巴士月台，出關後請跟隨導遊舉牌移動。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 舒適防風外套+洋蔥式穿法</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 2°C~8°C</span>
+            </div>
+        </section>
+
+        <section id="day2" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 2</span>
+                    <h2 class="font-bold text-lg text-slate-800">江戶古街與童話合掌村點燈</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">高山上三之町古街 ＆ 飛驒古川</h3>
+                        </div>
+                        <button onclick="editElement('d2-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d2-t1-desc" class="text-sm text-slate-500 pr-2">漫步高山最美老街，隨後前往飛驒古川拍攝瀨戶川與白壁土藏街的傳統江戶風情。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍江戶風情</span>
+                        <span class="bg-amber-50 text-amber-700 text-xs px-2 py-0.5 rounded-full font-medium">#必吃飛驒牛肉串</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2 py-0.5 rounded">活動</span>
+                            <h3 class="font-bold text-slate-800">白川鄉合掌村點燈夜景</h3>
+                        </div>
+                        <button onclick="editElement('d2-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d2-t2-desc" class="text-sm text-slate-500 pr-2">重頭戲登場！本日適逢農曆十四，坐擁99.8%極亮月光。17:18日落，17:30人工點燈。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍藍調夜景</span>
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#百萬夜景</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d2-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d2-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 17:38 - 17:40 是拍攝藍調與燈光交織的最佳黃金2分鐘！月光極亮，雪景層次細膩，務必提前於展望台卡位並備妥腳架與黑卡。</p>
+                    <p><strong>🚗 交通資訊：</strong> 全程大巴行駛（市區→高山→古川→白川鄉）。白川鄉當晚入住豐田自然學校或周邊民宿，免去外地拉車之苦。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 重裝防寒衣物、防水雪靴</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 -4°C~2°C</span>
+            </div>
+        </section>
+
+        <section id="day3" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 3</span>
+                    <h2 class="font-bold text-lg text-slate-800">清晨合掌村與新穗高樹冰絕景</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">白川鄉合掌村（清晨版）</h3>
+                        </div>
+                        <button onclick="editElement('d3-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d3-t1-desc" class="text-sm text-slate-500 pr-2">再度登上展望台，捕捉尚未被大批觀光客打擾、最純粹的世界遺產清晨寂靜美景。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍寂靜雪村</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2 py-0.5 rounded">活動</span>
+                            <h3 class="font-bold text-slate-800">新穗高雙層空中纜車</h3>
+                        </div>
+                        <button onclick="editElement('d3-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d3-t2-desc" class="text-sm text-slate-500 pr-2">搭乘日本唯一雙層纜車前往「奧飛驒高山屋脊」，飽覽北阿爾卑斯山脈壯闊全景與冬季限定樹冰。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍壯麗樹冰</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d3-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d3-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 建議準備廣角鏡頭拍攝大雪山大景；另備中長焦鏡頭特寫遠處被冰雪包裹的樹冰線條。若因氣候纜車停駛，將現場退費日幣3000元。</p>
+                    <p><strong>🚗 交通資訊：</strong> 山路容易結冰積雪，巴士會放慢速度。新穗高纜車站旁設有付費大巴專用車位，下車即是搭乘處。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 山頂極寒，需備齊防寒面罩與厚手套</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 -10°C</span>
+            </div>
+        </section>
+
+        <section id="day4" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 4</span>
+                    <h2 class="font-bold text-lg text-slate-800">天鵝湖、雪猴泡湯與松本城光雕</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">安曇野犀川白鳥湖</h3>
+                        </div>
+                        <button onclick="editElement('d4-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d4-t1-desc" class="text-sm text-slate-500 pr-2">1月份是野生天鵝飛來過冬的最高峰。清晨湖面常伴隨縹緲的「氣嵐」晨霧，極具神祕感。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍野生天鵝</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2 py-0.5 rounded">活動</span>
+                            <h3 class="font-bold text-slate-800">地獄谷野猿公苑（雪猴溫泉）</h3>
+                        </div>
+                        <button onclick="editElement('d4-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d4-t2-desc" class="text-sm text-slate-500 pr-2">捕捉世界級奇觀！觀賞在冰天雪地中，雪猴泡在溫泉裡那種慵懶、迷茫的溫馨互動神韻。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-amber-50 text-amber-700 text-xs px-2 py-0.5 rounded-full font-medium">#嚴禁腳架閃光</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">3</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2 py-0.5 rounded">活動</span>
+                            <h3 class="font-bold text-slate-800">國寶松本城・冬季大型光雕雷射秀</h3>
+                        </div>
+                        <button onclick="editElement('d4-t3-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d4-t3-desc" class="text-sm text-slate-500 pr-2">不上天守閣，於護城河畔夜拍「冰晶閃爍水鏡」主題光雕秀，與北阿爾卑斯雪山夜景相互輝映。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d4-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d4-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 雪猴園區內<strong>絕對禁止使用腳架與閃光燈</strong>。松本城夜拍時，將相機儘量放低貼近護城河未結冰的水面，能完美拍出雙城倒影。</p>
+                    <p><strong>🚗 交通資訊：</strong> 地獄谷大巴停在上林溫泉停車場，冬季步道結冰極滑，單程需<strong>慢步步行約40-50分鐘</strong>，請全體團員務必穿戴<strong>簡易冰爪</strong>。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 冰爪雪靴防滑防寒、多帶數顆備用電池</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 -5°C~-10°C</span>
+            </div>
+        </section>
+
+        <section id="day5" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 5</span>
+                    <h2 class="font-bold text-lg text-slate-800">中山道古道斜射光與都會夜景</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">奈良井宿（木曾大橋 ＆ 古街）</h3>
+                        </div>
+                        <button onclick="editElement('d5-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d5-t1-desc" class="text-sm text-slate-500 pr-2">拍攝純檜木打造的巨大木曾拱橋覆雪大景，隨後漫步傳統日式木造建築群老街。</p>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-purple-50 text-purple-700 text-xs px-2 py-0.5 rounded">活動</span>
+                            <h3 class="font-bold text-slate-800">妻籠宿「脇本陣奧谷」大絕斜射光</h3>
+                        </div>
+                        <button onclick="editElement('d5-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d5-t2-desc" class="text-sm text-slate-500 pr-2">日本經典攝影題材：冬日低角度陽光穿透百年老宅窗櫺，投射在圍爐裏煙霧中，形成夢幻天使光芒。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍天使光芒</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">3</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">名古屋綠洲 21 ＆ 名古屋電視塔</h3>
+                        </div>
+                        <button onclick="editElement('d5-t3-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d5-t3-desc" class="text-sm text-slate-500 pr-2">登上「水之宇宙飛船」玻璃水幕頂層，利用水面反射，捕捉五彩現代都會的極致未來感夜景。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d5-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d5-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 妻籠宿斜射光黃金時刻為 11:00 - 13:00。12:30之後光芒會剛好停留在廳堂正中間。夜拍名古屋電視塔時，將相機貼近地面的水幕可拍出對稱倒影。</p>
+                    <p><strong>🚗 交通資訊：</strong> 奈良井大巴停車場與古街被國道隔開，請走設有除雪設施的人行地下通道，步行1-2分鐘即可安全抵達精華拍攝區。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 古道慢步防風保暖、市區可換輕便大衣</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 3°C~9°C</span>
+            </div>
+        </section>
+
+        <section id="day6" class="bg-white japanese-card p-5 border border-slate-100 relative">
+            <div class="flex justify-between items-center mb-4">
+                <div class="flex items-center space-x-2">
+                    <span class="bg-[#3B7AAE] text-white text-sm font-bold px-3 py-1 rounded-lg">DAY 6</span>
+                    <h2 class="font-bold text-lg text-slate-800">古剎神宮、名城金鯱與完美歸途</h2>
+                </div>
+            </div>
+            
+            <div class="space-y-4 border-l-2 border-slate-100 pl-4 ml-2">
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">1</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded">景點</span>
+                            <h3 class="font-bold text-slate-800">熱田神宮 ＆ 名古屋城</h3>
+                        </div>
+                        <button onclick="editElement('d6-t1-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d6-t1-desc" class="text-sm text-slate-500 pr-2">熱田神宮捕捉巫女走過參道的純淨人文；名古屋城則於護城河外圍拍攝宏偉天守閣與屋頂發光的金虎鯨（金鯱）。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-rose-50 text-rose-600 text-xs px-2 py-0.5 rounded-full font-medium">#必拍金虎鯨</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">2</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-orange-50 text-orange-700 text-xs px-2 py-0.5 rounded">購物</span>
+                            <h3 class="font-bold text-slate-800">免稅店 ＆ 永旺夢樂城常滑</h3>
+                        </div>
+                        <button onclick="editElement('d6-t2-desc')" class="text-xs text-slate-400 hover:text-[#3B7AAE] p-1"><i class="fa-solid fa-pen text-[11px]"></i> 編輯</button>
+                    </div>
+                    <p id="d6-t2-desc" class="text-sm text-slate-500 pr-2">最後的物資補給與土產採買。隨後前往機場拍攝大正・江戶復古建築商店街。</p>
+                    <div class="flex flex-wrap gap-1 mt-2">
+                        <span class="bg-amber-50 text-amber-700 text-xs px-2 py-0.5 rounded-full font-medium">#必買日本土產</span>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <span class="absolute -left-[23px] bg-blue-100 text-[#3B7AAE] rounded-full p-1 text-xs w-5 h-5 flex items-center justify-center font-bold">3</span>
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-center gap-1.5 mb-1">
+                            <span class="bg-blue-50 text-[#3B7AAE] text-xs px-2 py-0.5 rounded">交通</span>
+                            <h3 class="font-bold text-slate-800">中部國際機場 → 桃園機場</h3>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-500">搭乘星宇航空 JX839 (19:15-21:50) 返回溫暖的家，結束精彩的六天雪國攝影之旅。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 bg-slate-50 rounded-xl p-3 text-xs relative">
+                <div class="flex justify-between items-center mb-1">
+                    <p class="text-[#3B7AAE] font-bold"><i class="fa-solid fa-camera mr-1"></i> 導遊攝影秘笈</p>
+                    <button onclick="editElement('d6-tips')" class="text-[11px] text-slate-400 hover:text-[#3B7AAE]"><i class="fa-solid fa-pen text-[10px]"></i> 編輯秘笈</button>
+                </div>
+                <div id="d6-tips" class="space-y-1 text-slate-600">
+                    <p><strong>💡 拍照小技巧：</strong> 拍攝名古屋城天守閣時，建議站在護城河外圍使用中長焦鏡頭製造「壓縮感」，將白色城牆與屋頂發光的金色守護獸完美壓縮在同一個畫面中。</p>
+                    <p><strong>🚗 交通資訊：</strong> 名古屋城正門與東門均設有超大型巴士停車場，下車步行3分鐘即可抵達核心構圖區。AEON MALL距離機場僅10分鐘車程，時間充裕。</p>
+                </div>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between text-xs text-slate-500">
+                <span>👗 <strong>建議穿著：</strong> 方便機場安檢、回台可快速穿脫的保暖衣物</span>
+                <span class="text-[#3B7AAE] font-medium">☀️ 約 15°C~22°C</span>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[92%] max-w-sm bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-blue-50 py-2.5 px-4 z-50 flex justify-around items-center">
+        <a href="#day1" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D1</span>
+            <span class="text-[10px] mt-0.5 scale-90">啟程</span>
+        </a>
+        <a href="#day2" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D2</span>
+            <span class="text-[10px] mt-0.5 scale-90">點燈</span>
+        </a>
+        <a href="#day3" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D3</span>
+            <span class="text-[10px] mt-0.5 scale-90">樹冰</span>
+        </a>
+        <a href="#day4" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D4</span>
+            <span class="text-[10px] mt-0.5 scale-90">雪猴</span>
+        </a>
+        <a href="#day5" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D5</span>
+            <span class="text-[10px] mt-0.5 scale-90">古道</span>
+        </a>
+        <a href="#day6" class="flex flex-col items-center text-slate-400 hover:text-[#3B7AAE] transition-colors focus:text-[#3B7AAE]">
+            <span class="text-xs font-bold leading-none">D6</span>
+            <span class="text-[10px] mt-0.5 scale-90">歸途</span>
+        </a>
+    </nav>
+
+    <script>
+        // 點擊按鈕觸發編輯
+        function editElement(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                // 切換為可編輯狀態
+                el.contentEditable = "true";
+                el.focus();
+                
+                // 當失去焦點時，自動結束編輯狀態
+                el.addEventListener('blur', function() {
+                    el.contentEditable = "false";
+                }, { once: true });
+            }
+        }
+
+        // 導覽條點擊高亮維持
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.forEach(l => l.classList.remove('text-[#3B7AAE]'));
+                link.classList.add('text-[#3B7AAE]');
+            });
+        });
+    </script>
+</body>
+</html>
